@@ -1,7 +1,7 @@
 # 2026 - Rust
 
-Std only, no crates. Each day is a module in `src/` with its tests alongside, a thin binary in
-`src/bin/` and a benchmark in `benches/`.
+Std only, no crates, no shared library. Each day is one self-contained binary in `src/bin/`: its
+solution, its tests and its benchmark.
 
 ## Usage
 
@@ -24,5 +24,5 @@ cargo test
 ### Benchmarks
 
 ```bash
-cargo bench
+cargo test --release -- --ignored --nocapture
 ```
