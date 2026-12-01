@@ -38,7 +38,8 @@ These are the mean stats over multiple sample runs.
 
 | Part | TypeScript |
 | ---- | ---------- |
-| 1    | 0.12 ms    |
+| 1    | 0.13 ms    |
+| 2    | 0.15 ms    |
 
 ## Stats 2024
 
