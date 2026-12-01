@@ -29,6 +29,8 @@ jobs:
           node-version: ${{ steps.node.outputs.version }}
 
       - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
 
       - name: Resolve yarn cache folder
         id: yarn-config
@@ -79,3 +81,10 @@ jobs:
 
       - name: Test
         run: yarn workspaces foreach -A --include 'advent-of-code-*-typescript' run test --run
+
+      - name: Rust 2026 (format, lint, test)
+        working-directory: 2026/rust
+        run: |
+          cargo fmt --check
+          cargo clippy --all-targets -- -D warnings
+          cargo test
