@@ -30,6 +30,16 @@ cd 2022/typescript
 
 Open the README.md file of the selected folder to see how to run the solutions.
 
+## Stats 2026
+
+These are the mean stats over multiple sample runs.
+
+### Day 1
+
+| Part | TypeScript |
+| ---- | ---------- |
+| 1    | 0.12 ms    |
+
 ## Stats 2024
 
 These are the mean stats over multiple sample runs.
