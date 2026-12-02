@@ -45,7 +45,8 @@ These are the mean stats over multiple sample runs.
 
 | Part | TypeScript | Rust     |
 | ---- | ---------- | -------- |
-| 1    | 0.012 ms   | 0.001 ms |
+| 1    | 0.012 ms   | 0.002 ms |
+| 2    | 0.22 ms    | 0.006 ms |
 
 ## Stats 2024
 
