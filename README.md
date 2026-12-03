@@ -41,6 +41,13 @@ These are the mean stats over multiple sample runs.
 | 1    | 0.13 ms    | 0.04 ms |
 | 2    | 0.15 ms    | 0.04 ms |
 
+### Day 2
+
+| Part | TypeScript | Rust     |
+| ---- | ---------- | -------- |
+| 1    | 0.012 ms   | 0.002 ms |
+| 2    | 0.22 ms    | 0.006 ms |
+
 ## Stats 2024
 
 These are the mean stats over multiple sample runs.
