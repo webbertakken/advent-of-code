@@ -43,6 +43,10 @@ describe('Day 03', () => {
       expect(countSquares('\n')).toEqual(0)
     })
 
+    it('rejects an unknown map cell', () => {
+      expect(() => countSquares('#.\n.x')).toThrow('Unknown map cell: x')
+    })
+
     it('works with real input', () => {
       expect(countSquares(input)).toEqual(405)
     })
@@ -75,6 +79,10 @@ describe('Day 03', () => {
 
     it('finds nothing in an empty map', () => {
       expect(countRotatedSquares('\n')).toEqual(0)
+    })
+
+    it('rejects an unknown map cell', () => {
+      expect(() => countRotatedSquares('#.\n.x')).toThrow('Unknown map cell: x')
     })
 
     it('works with real input', () => {
