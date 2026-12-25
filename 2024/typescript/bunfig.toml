@@ -1,0 +1,4 @@
+# A script that imports a package nobody installed is an error. Bun would fetch and run the newest one npm has under
+# that name, whoever put it there.
+[install]
+auto = "disable"
